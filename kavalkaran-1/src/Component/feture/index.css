@@ -1,0 +1,17 @@
+.feature-arrow-right{
+    font-size: 13px;
+    color: gray;
+}
+
+.feature-arrow-dot{
+    font-size: 13px;
+    color: rgb(148, 144, 144);
+}
+
+.feature-content-head{
+    font-weight: 700;
+}
+
+.feature-right-card-main{
+    background-color: rgb(251, 211, 211);
+}

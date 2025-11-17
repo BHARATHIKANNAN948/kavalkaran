@@ -1,0 +1,38 @@
+.bg-img {
+    background-image: url("../../Assets/Images/conatctbg.jpg");
+    /* background-image: url("../../Assets/Images/contact-bg.jpg"); */
+
+    min-height: 380px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    padding: 100px;
+    background-attachment: fixed;
+}
+
+.custom-input {
+    padding: 10px 20px; 
+    background-color: #f8f9fa; 
+    border: 1px solid #ddd; 
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    background-color: #fff;
+    box-shadow: 0 0 5px rgb(221, 63, 63); 
+    outline: none; 
+}
+
+.custom-input::placeholder {
+    color: #aaa;
+    font-style: italic; 
+}
+
+.submit-button{
+    border: none;
+    background-color: rgb(231, 49, 49);
+    color: white;
+    padding: 10px 30px 10px 30px;
+    border-radius: 5px;
+}

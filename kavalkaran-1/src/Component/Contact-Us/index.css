@@ -1,0 +1,17 @@
+.contact-icon-headset{
+    font-size: 50px;
+    color: rgb(221, 42, 42);
+}
+
+.contact-content-header-call{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.contact-card-main{
+    border-radius: 0px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+
+}

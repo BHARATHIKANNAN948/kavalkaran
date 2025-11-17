@@ -1,0 +1,40 @@
+.service-cs-main {
+    border: 1px solid rgba(255, 0, 0, 0.8);
+    border-radius: 0px;
+    margin-top: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+    background-color: white; /* Default background color */
+    transition: all 0.3s ease; /* Smooth transition for background and text */
+}
+
+.service-cs-main:hover {
+    background-color: rgba(255, 0, 0, 0.8); 
+}
+
+.service-cs-main:hover .service-card-header,
+.service-cs-main:hover .service-card-content {
+    color: white; 
+}
+
+.service-cs-main:hover .service-card-icon {
+    color: black; 
+}
+
+.service-card-header {
+    font-size: 20px;
+    font-weight: bold;
+    transition: color 0.3s ease; 
+}
+
+.service-card-content {
+    color: gray;
+    transition: color 0.3s ease; 
+}
+
+.service-card-icon {
+    font-size: 30px;
+    color: rgb(225, 30, 30); 
+    transition: color 0.3s ease; 
+}

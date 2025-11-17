@@ -1,0 +1,51 @@
+
+  .company-logo {
+    width: 60px;
+    margin: 10px auto;
+  }
+  
+  .testimonial-comment {
+    font-size: 18px;
+    color: #333;
+    margin: 20px auto;
+    line-height: 1.5;
+  }
+  
+  .user-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 10px auto;
+  }
+  
+  .testimonial-name {
+    margin: 10px 0 5px;
+    font-weight: bold;
+    font-size: 18px;
+  }
+  
+  .testimonial-position {
+    color: gray;
+    font-size: 14px;
+  }
+  
+  .navigation-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .dot {
+    width: 12px;
+    height: 12px;
+    margin: 0 5px;
+    background-color: #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .dot.active {
+    background-color: red;
+  }
+  

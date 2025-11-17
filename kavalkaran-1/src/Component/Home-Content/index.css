@@ -1,0 +1,65 @@
+*{
+    font-family:"Open Sans",sans-serif;
+}
+
+.card_first_content {
+    font-size: 20px
+}
+
+.card_second_head{
+    /* background-color: blueviolet; */
+    border-top: 2px solid rgba(226, 43, 43, 0.921);
+   
+}
+
+.card_content_name{
+    background-color: rgba(226, 43, 43, 0.921);
+    padding: 2px 20px 10px 20px;
+    color: white;
+}
+/* 
+.home-card-main{
+    border: none;
+    padding: 20px;
+    background-color:rgba(232, 108, 101, 0.951);
+    color: white;
+    border-radius: 0px;
+    text-align: start;
+}
+
+.home-card-main {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-card-main:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+} */
+
+
+.custom-card {
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+
+  }
+  .custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  .card-blue {
+    background: linear-gradient(135deg, #68d8f7, #5ea3f8);
+  }
+  .card-pink {
+    background: linear-gradient(135deg, #fb879b, #ff7eb3);
+  }
+  .card-purple {
+    background: linear-gradient(135deg, #b3aefa, #9c8ffd);
+  }
+  .card-green {
+    background: linear-gradient(135deg, #7cf2d1, #2fdcd9);
+  }

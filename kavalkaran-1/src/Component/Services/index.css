@@ -1,0 +1,29 @@
+.service-card-main{
+    border: none;
+    border-radius: 0px;
+    margin-top: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+
+}
+
+.service-card-header{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.service-card-content{
+    color: gray;
+}
+
+.service-card-icon{
+    font-size: 30px;
+    color: rgb(225, 30, 30);
+}
+
+.service-btn-1{
+    border: none;
+    padding: 10px;
+    border: 1px solid rgb(225, 30, 30);
+    background-color: transparent;
+    color: rgb(225, 30, 30);
+}

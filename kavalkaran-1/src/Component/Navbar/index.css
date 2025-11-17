@@ -1,0 +1,28 @@
+.first-navbar{
+    background-color:black;
+    color: white;
+  }
+
+  .navbar-location{
+    background-color: rgb(225, 41, 41);
+    padding: 5px;
+    border-radius: 50px;
+  }
+  
+  .social-icon{
+    background-color: transparent;
+    color:rgb(225, 41, 41) ;
+  }
+
+  .nav-link:hover{
+    color:rgb(225, 41, 41);
+  }
+
+  .nav-link {
+    color: black;
+    text-decoration: none;
+}
+
+.nav-link:target {
+    color: red;
+}

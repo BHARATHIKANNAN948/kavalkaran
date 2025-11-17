@@ -1,0 +1,54 @@
+.banner-header-text {
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+}
+
+.banner-container {
+    background-color: #ff0000;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.banner-con-1 {
+    text-align: left;
+    padding-top: 100px;
+}
+.banner-container .banner-image img{
+    max-width: 500px;
+}
+
+.banner-header-content {
+    color: white;
+
+}
+
+.banner-contact-btn {
+    border: none;
+    padding: 10px 40px 10px 40px;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.banner-contact-btn:hover{
+    background-color: #fff;
+    color: black;
+}
+
+
+.banner-contact-btn1 {
+    border: none;
+    padding: 10px 40px 10px 40px;
+    border-radius: 5px;
+    margin: 10px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.banner-contact-btn1:hover{
+    background-color: #fff;
+    color: black;
+}

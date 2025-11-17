@@ -1,0 +1,36 @@
+.feature-arrow-right{
+    font-size: 13px;
+    color: gray;
+}
+
+.feature-arrow-dot{
+    font-size: 13px;
+    color: rgb(148, 144, 144);
+}
+
+.feature-content-head{
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.feature-content-btn{
+    display: inline;
+    border: 1px solid rgb(205, 57, 57);
+    padding: 10px;
+    cursor: pointer;
+}
+
+.feature-content-btn:hover{
+    background-color: rgb(245, 115, 115);
+    color: white;
+}
+
+
+.feature-content-btn-div{
+    margin-top: 30px;
+
+}
+
+.left-side{
+    margin-left: 50px;
+}

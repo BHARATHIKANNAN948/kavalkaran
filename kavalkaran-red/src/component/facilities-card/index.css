@@ -1,0 +1,93 @@
+.card_second_head{
+    /* / background-color: blueviolet;  / */
+      border-top: 2px solid rgba(226, 43, 43, 0.921);
+     
+  }
+  
+  .card_content_name{
+      background-color: rgb(208 9 10);
+      padding: 2px 20px 10px 20px;
+      color: white;
+  }
+  *{
+      font-family:"Open Sans",sans-serif;
+  }
+  
+  .card_first_content {
+      font-size: 20px
+  }
+  
+  .card_second_head{
+      /* / / background-color: blueviolet; / / */
+      border-top: 2px solidrgb(208 9 10);
+     
+  }
+  
+  .card_content_name{
+      background-color: rgba(226, 43, 43, 0.921);
+      padding: 2px 20px 10px 20px;
+      color: white;
+  }
+  
+  .home-card-main01{
+      border: none;
+      padding: 30px;
+      /* / background-color: rgb(47, 47, 47); / */
+      background-color:  rgb(255 255 255 / 66%);
+      /* / box-shadow: 0 4px 15px rgba(37, 5, 218, 0.2);  / */
+      box-shadow: 0 4px 15px rgba(255, 255, 255, 1); 
+      color: white;
+      border-radius: 0px;
+      text-align: start;
+  }
+  
+  .home-card-main01 {
+      border: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .home-card-main01:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.); 
+      /* / box-shadow: 0 4px 15px rgba(47, 47, 47, 47.32);  / */
+  }
+  .bg-img1 {
+      background-image: url("../../Asset/images/tr.avif");
+     
+  
+      min-height: 380px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      position: relative;
+      padding: 100px;
+      background-attachment: fixed;
+  }
+  
+.custom-card {
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+
+  }
+  .custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.5);
+  }
+  .card-blue {
+    background-color:#ffffff36;
+   
+}
+  
+  /* .card-pink {
+    background: linear-gradient(135deg, #fb879b, #ff7eb3);
+  }
+  .card-purple {
+    background: linear-gradient(135deg, #b3aefa, #9c8ffd);
+  }
+  .card-green {
+    background: linear-gradient(135deg, #7cf2d1, #2fdcd9);
+  } */

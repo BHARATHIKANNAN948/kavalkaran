@@ -1,0 +1,32 @@
+.contact-section {
+    background-color: rgba(255, 0, 0, 0.8)  ;
+    color: white;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+    border-radius: 10px;
+  }
+
+  .contact-section .icon {
+    font-size: 2rem;
+    margin-right: 15px;
+  }
+
+  .contact-section .info {
+    font-size: 1rem;
+    font-weight: bold;
+  }
+
+  .contact-section .description {
+    font-size: 1.2rem;
+  }
+
+  .contact-section .divider {
+    height: 1px;
+    background-color: white;
+    margin-top: 10px;
+  }
+  .contact-icon-png{
+
+    font-size: 30px;
+    margin-right: 10px;
+  }

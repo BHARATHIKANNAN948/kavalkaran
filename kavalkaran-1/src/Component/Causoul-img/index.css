@@ -1,0 +1,9 @@
+#carouselExampleSlidesOnly {
+    height: 500px;
+    overflow: hidden;
+}
+
+.custom-carousel-image {
+    height: 500px;
+    object-fit: cover; 
+}

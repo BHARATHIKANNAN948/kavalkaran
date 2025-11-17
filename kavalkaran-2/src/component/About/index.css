@@ -1,0 +1,27 @@
+.aboutus-header{
+    color: red;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.aboutus-content{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.aboutus-para{
+    color: gray;
+}
+
+.font-icon-ficilitie{
+    background-color: red;
+    color: white;
+    padding: 20px;
+    font-size: 30px;
+    border-radius: 5px;
+}
+
+.ficilitie-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }

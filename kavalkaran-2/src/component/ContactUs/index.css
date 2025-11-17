@@ -1,0 +1,192 @@
+*{
+    outline: none;
+    box-sizing: border-box;
+  }
+  
+
+.form-header-con{
+    font-weight: bold;
+}
+.form-container form .form-row{
+  display: flex;
+  margin: 32px 0;
+}
+form .form-row .input-data{
+  width: 100%;
+  height: 40px;
+  margin: 0 20px;
+  position: relative;
+}
+form .form-row .textarea{
+  height: 70px;
+}
+.input-data input,
+.textarea textarea{
+    background-color: transparent;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  font-size: 17px;
+  border-bottom: 2px solid rgba(0,0,0, 0.12);
+}
+.input-data input:focus ~ label, .textarea textarea:focus ~ label,
+.input-data input:valid ~ label, .textarea textarea:valid ~ label{
+  transform: translateY(-20px);
+  font-size: 14px;
+  color: #ff0000;
+}
+.textarea textarea{
+  resize: none;
+  padding-top: 10px;
+}
+.input-data label{
+  position: absolute;
+  pointer-events: none;
+  bottom: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  right: 85%;
+  color: gray;
+}
+
+.input-data .form-name{
+    position: absolute;
+    pointer-events: none;
+    bottom: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    right: 75%;
+    color: gray;
+  }
+
+  .input-data .form-name-1{
+    position: absolute;
+    pointer-events: none;
+    bottom: 10px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    right: 87%;
+    color: gray;
+  }
+
+.textarea label{
+  width: 100%;
+  bottom: 40px;
+  background: #fff;
+}
+.input-data .underline{
+  position: absolute;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  right: 50%;
+}
+.input-data .underline:before{
+  position: absolute;
+  content: "";
+  height: 2px;
+  width: 100%;
+  background: #ff0000;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+.input-data input:focus ~ .underline:before,
+.input-data input:valid ~ .underline:before,
+.textarea textarea:focus ~ .underline:before,
+.textarea textarea:valid ~ .underline:before{
+  transform: scale(1);
+}
+
+.form-btn-page{
+    border: none;
+    padding: 15px 40px 15px 40px;
+    background-color: #ff0000;
+    color: white;
+    border-radius: 5px;
+}
+.form-btn-page:hover{
+    background-color: #ff0000;
+
+}
+
+@media (max-width: 700px) {
+  .form-container .text{
+    font-size: 30px;
+  }
+  .form-container form{
+    padding: 10px 0 0 0;
+  }
+  .form-container form .form-row{
+    display: block;
+  }
+  form .form-row .input-data{
+    margin: 35px 0!important;
+  }
+  .submit-btn .input-data{
+    width: 40%!important;
+  }
+}
+
+.input-data1 textarea {
+    width: 100%;
+    outline: none;
+    resize: none;
+    padding: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    background-color: transparent;
+    transition: border-color 0.3s ease; /* Smooth transition */
+}
+
+/* Red border when textarea is focused */
+.input-data1 textarea:focus {
+    border: 2px solid red;
+}
+
+
+/* contact us */
+
+.contactus-text{
+ font-size: 17px;
+}
+
+.contactus-content-text{
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.contact-icon{
+    font-size: 25px;
+    color:red;
+
+}
+
+.contact_number{
+    font-size: 20px;
+    color:rgb(110, 110, 110);
+}
+.contact-main-side{
+  border-right: 1px solid red;
+  border-left: 1px solid red;
+}
+.contact-main1-side{
+  border-right: 1px solid red;
+   
+}
+.contact-main2-side{
+  border-right: 1px solid red;
+    
+}
+
+
+.call-base-container{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.call-base-header{
+    font-weight: 600;
+    font-size: 20px;
+}
